@@ -30,6 +30,8 @@ def send(token, chat, item):
                                  "caption": caption, "supports_streaming": "true"})
         if len(text) > 1024:
             api(token, "sendMessage", {"chat_id": chat, "text": text})
+    elif item["type"] == "photo":
+        api(token, "sendPhoto", {"chat_id": chat, "photo": item["photo_url"], "caption": text[:1024]})
     else:
         api(token, "sendMessage", {"chat_id": chat, "text": text,
                                    "disable_web_page_preview": "true"})

@@ -30,5 +30,53 @@
     "status": "draft",
     "video_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/reels/alfred_ru.mp4",
     "text": "Учёт в отеле до сих пор в тетради или Excel? ALFRED SYSTEM: номера, оплаты и экран приветствия для гостей в одной системе. Цена и демо: Instagram instagram.com/smart_hotel_uz или +998 94 743 46 16"
+  },
+  {
+    "id": "photo-1",
+    "type": "photo",
+    "when": "2026-12-09T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p1.jpg",
+    "text": "Daftarda yozilgan to'lov yo'qoldi, hisob mos kelmadi? 😩\nMehmonxonada bu tez-tez bo'ladi.\n\nALFRED SYSTEM: har bir xona, to'lov va mehmon bitta jadvalda, avtomatik hisoblanadi. ✅\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+  },
+  {
+    "id": "photo-2",
+    "type": "photo",
+    "when": "2026-12-10T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p2.jpg",
+    "text": "Mehmon xonaga kirdi, televizor uni kutib oldi. 📺👋\nBirinchi taassurot shunday boshlanadi.\n\nWelcome Guest TV ekrani: ism, xizmatlar va mehmonxona haqida ma'lumot bir ekranda.\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+  },
+  {
+    "id": "photo-3",
+    "type": "photo",
+    "when": "2026-12-11T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p3.jpg",
+    "text": "Kun tugadi. Kassani qo'lda sanash shartmi? 🌙\nALFRED SYSTEM kunlik tushumni, qarzlarni va bo'sh xonalarni jadvalda ko'rsatadi.\n\nSiz esa dam oling. ☕\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+  },
+  {
+    "id": "photo-4",
+    "type": "photo",
+    "when": "2026-12-12T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p4.jpg",
+    "text": "🔥 Dastlabki 5 ta mehmonxonaga maxsus narx!\nBir martalik to'lov: $210 (odatdagi narx $300, 30% chegirma).\n20 tagacha xonali mehmonxonalar uchun.\n\nJoylar cheklangan. Yozing, ko'rsatib beramiz. 👇\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+  },
+  {
+    "id": "photo-5",
+    "type": "photo",
+    "when": "2026-12-13T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p5.jpg",
+    "text": "❓ Savollaringiz bormi?\nNarx, demo va o'rnatish haqida botimizga yozing, javob beramiz.\n\nBot savol-javob uchun ishlaydi: @smart_hotel_uz_bot 👇\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+  },
+  {
+    "id": "photo-6",
+    "type": "photo",
+    "when": "2026-12-14T20:00:00+05:00",
+    "status": "pending",
+    "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p6.jpg",
+    "text": "Mehmon uxlab qoldi, soat 12:05. 😴\nCheck-out vaqti o'tdi: bot resepshnga xabar yuboradi, resepshn mehmonga hurmat bilan eslatadi, hisob avtomatik yopiladi. ✅\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
   }
 ]
