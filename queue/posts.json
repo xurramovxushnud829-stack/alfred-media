@@ -1,5 +1,12 @@
 [
   {
+    "id": "test-1",
+    "type": "text",
+    "when": "2026-12-08T11:50:00+05:00",
+    "status": "pending",
+    "text": "✅ Test post. ALFRED SYSTEM kanali ishga tushmoqda. (Bu xabar keyin o'chiriladi.)"
+  },
+  {
     "id": "pin-intro",
     "type": "text",
     "when": "2026-12-09T19:00:00+05:00",
