@@ -92,7 +92,7 @@
   {
     "id": "carousel-1",
     "type": "album",
-    "status": "pending",
+    "status": "sent",
     "when": "2026-12-10T00:58:00+05:00",
     "photo_urls": [
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/carousel1/Alfred_post_1.jpg",
@@ -101,6 +101,7 @@
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/carousel1/Alfred_post_4.jpg",
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/carousel1/Alfred_post_5.jpg"
     ],
-    "text": "Mehmonxonangizda hisob-kitob hali ham daftardami? 📒\n\nALFRED SYSTEM bilan:\n✅ Mehmon xona ichida yoziladi: ismni yozasiz, sana, tunlar, narx va balans avtomatik\n✅ Bosh sahifa butun mehmonxonani ko'rsatadi: band xonalar, tushum, qarz\n✅ Har bir to'lov tarixda qoladi, o'chirilsa ham ko'rinadi\n✅ TV ekran mehmonni ismi bilan, o'z tilida kutib oladi (33 til)\n\n👉 Demo uchun yozing:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+    "text": "Mehmonxonangizda hisob-kitob hali ham daftardami? 📒\n\nALFRED SYSTEM bilan:\n✅ Mehmon xona ichida yoziladi: ismni yozasiz, sana, tunlar, narx va balans avtomatik\n✅ Bosh sahifa butun mehmonxonani ko'rsatadi: band xonalar, tushum, qarz\n✅ Har bir to'lov tarixda qoladi, o'chirilsa ham ko'rinadi\n✅ TV ekran mehmonni ismi bilan, o'z tilida kutib oladi (33 til)\n\n👉 Demo uchun yozing:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz",
+    "sent_at": "2026-12-09T19:59:18.612774+00:00"
   }
 ]
