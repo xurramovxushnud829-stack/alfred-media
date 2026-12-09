@@ -30,6 +30,10 @@ def send(token, chat, item):
                                  "caption": caption, "supports_streaming": "true"})
         if len(text) > 1024:
             api(token, "sendMessage", {"chat_id": chat, "text": text})
+    elif item["type"] == "album":
+        media = [{"type": "photo", "media": u} for u in item["photo_urls"]]
+        media[0]["caption"] = text[:1024]
+        api(token, "sendMediaGroup", {"chat_id": chat, "media": json.dumps(media)})
     elif item["type"] == "photo":
         api(token, "sendPhoto", {"chat_id": chat, "photo": item["photo_url"], "caption": text[:1024]})
     else:
