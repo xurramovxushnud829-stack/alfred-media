@@ -108,9 +108,10 @@
   {
     "id": "billing-demo",
     "type": "video",
-    "status": "pending",
+    "status": "sent",
     "when": "2026-12-10T23:38:00+05:00",
     "video_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/reels/alfred_billing_demo.mp4",
-    "text": "Mehmonni yozish 4 qadamda, qolgani avtomatik ⚡\n\n1️⃣ Xonaga mehmon ismini yozasiz\n2️⃣ Narxni kiritasiz, hisob o'zi chiqadi\n3️⃣ Bosh sahifada barcha xonalar ko'rinadi\n4️⃣ To'lovni belgilaysiz, holat: Paid ✅\n\nALFRED SYSTEM: Google Sheets ichida ishlaydigan mehmonxona billingi.\n\n💬 Narxni bilish uchun \"NARX\" deb yozing:\n🤖 @smart_hotel_uz_bot\n📞 +998 94 743 46 16\n📸 instagram.com/smart_hotel_uz"
+    "text": "Mehmonni yozish 4 qadamda, qolgani avtomatik ⚡\n\n1️⃣ Xonaga mehmon ismini yozasiz\n2️⃣ Narxni kiritasiz, hisob o'zi chiqadi\n3️⃣ Bosh sahifada barcha xonalar ko'rinadi\n4️⃣ To'lovni belgilaysiz, holat: Paid ✅\n\nALFRED SYSTEM: Google Sheets ichida ishlaydigan mehmonxona billingi.\n\n💬 Narxni bilish uchun \"NARX\" deb yozing:\n🤖 @smart_hotel_uz_bot\n📞 +998 94 743 46 16\n📸 instagram.com/smart_hotel_uz",
+    "sent_at": "2026-12-10T18:38:11.892034+00:00"
   }
 ]
