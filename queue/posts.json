@@ -104,5 +104,13 @@
     ],
     "text": "Mehmonxonangizda hisob-kitob hali ham daftardami? 📒\n\nALFRED SYSTEM bilan:\n✅ Mehmon xona ichida yoziladi: ismni yozasiz, sana, tunlar, narx va balans avtomatik\n✅ Bosh sahifa butun mehmonxonani ko'rsatadi: band xonalar, tushum, qarz\n✅ Har bir to'lov tarixda qoladi, o'chirilsa ham ko'rinadi\n✅ TV ekran mehmonni ismi bilan, o'z tilida kutib oladi (33 til)\n\n👉 Demo uchun yozing:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz",
     "sent_at": "2026-12-09T19:59:18.612774+00:00"
+  },
+  {
+    "id": "billing-demo",
+    "type": "video",
+    "status": "pending",
+    "when": "2026-12-10T23:38:00+05:00",
+    "video_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/reels/alfred_billing_demo.mp4",
+    "text": "Mehmonni yozish 4 qadamda, qolgani avtomatik ⚡\n\n1️⃣ Xonaga mehmon ismini yozasiz\n2️⃣ Narxni kiritasiz, hisob o'zi chiqadi\n3️⃣ Bosh sahifada barcha xonalar ko'rinadi\n4️⃣ To'lovni belgilaysiz, holat: Paid ✅\n\nALFRED SYSTEM: Google Sheets ichida ishlaydigan mehmonxona billingi.\n\n💬 Narxni bilish uchun \"NARX\" deb yozing:\n🤖 @smart_hotel_uz_bot\n📞 +998 94 743 46 16\n📸 instagram.com/smart_hotel_uz"
   }
 ]
