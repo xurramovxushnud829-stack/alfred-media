@@ -117,13 +117,14 @@
   {
     "id": "ru-real-photos-1",
     "type": "album",
-    "status": "pending",
+    "status": "sent",
     "when": "2026-12-11T10:34:28+05:00",
     "photo_urls": [
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/1_billing_glavni.jpg",
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/2_room_101.jpg",
       "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/3_welcome_tv_ru.jpg"
     ],
-    "text": "Учёт в гостинице всё ещё в тетради? 📒\n\nЭто реальные экраны ALFRED SYSTEM 👇\n\n1️⃣ Главная страница — вся гостиница на одном экране: занятые номера, гости, сумма, статус оплаты (Paid / Due)\n2️⃣ Лист номера — вписываете имя гостя, а даты, ночи, цена и баланс считаются автоматически\n3️⃣ Welcome TV — телевизор в номере встречает гостя по имени, на его языке, и показывает его счёт\n\n✅ Без ошибок и потерянных денег\n✅ Каждая оплата сохраняется в истории\n✅ Работает в Google Sheets, ничего устанавливать не нужно\n\n👉 Бесплатная демонстрация:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+    "text": "Учёт в гостинице всё ещё в тетради? 📒\n\nЭто реальные экраны ALFRED SYSTEM 👇\n\n1️⃣ Главная страница — вся гостиница на одном экране: занятые номера, гости, сумма, статус оплаты (Paid / Due)\n2️⃣ Лист номера — вписываете имя гостя, а даты, ночи, цена и баланс считаются автоматически\n3️⃣ Welcome TV — телевизор в номере встречает гостя по имени, на его языке, и показывает его счёт\n\n✅ Без ошибок и потерянных денег\n✅ Каждая оплата сохраняется в истории\n✅ Работает в Google Sheets, ничего устанавливать не нужно\n\n👉 Бесплатная демонстрация:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz",
+    "sent_at": "2026-12-11T05:34:44.142693+00:00"
   }
 ]
