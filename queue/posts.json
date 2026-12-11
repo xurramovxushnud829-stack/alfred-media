@@ -113,5 +113,17 @@
     "video_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/reels/alfred_billing_demo.mp4",
     "text": "Mehmonni yozish 4 qadamda, qolgani avtomatik ⚡\n\n1️⃣ Xonaga mehmon ismini yozasiz\n2️⃣ Narxni kiritasiz, hisob o'zi chiqadi\n3️⃣ Bosh sahifada barcha xonalar ko'rinadi\n4️⃣ To'lovni belgilaysiz, holat: Paid ✅\n\nALFRED SYSTEM: Google Sheets ichida ishlaydigan mehmonxona billingi.\n\n💬 Narxni bilish uchun \"NARX\" deb yozing:\n🤖 @smart_hotel_uz_bot\n📞 +998 94 743 46 16\n📸 instagram.com/smart_hotel_uz",
     "sent_at": "2026-12-10T18:38:11.892034+00:00"
+  },
+  {
+    "id": "ru-real-photos-1",
+    "type": "album",
+    "status": "pending",
+    "when": "2026-12-11T10:34:28+05:00",
+    "photo_urls": [
+      "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/1_billing_glavni.jpg",
+      "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/2_room_101.jpg",
+      "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/ru1/3_welcome_tv_ru.jpg"
+    ],
+    "text": "Учёт в гостинице всё ещё в тетради? 📒\n\nЭто реальные экраны ALFRED SYSTEM 👇\n\n1️⃣ Главная страница — вся гостиница на одном экране: занятые номера, гости, сумма, статус оплаты (Paid / Due)\n2️⃣ Лист номера — вписываете имя гостя, а даты, ночи, цена и баланс считаются автоматически\n3️⃣ Welcome TV — телевизор в номере встречает гостя по имени, на его языке, и показывает его счёт\n\n✅ Без ошибок и потерянных денег\n✅ Каждая оплата сохраняется в истории\n✅ Работает в Google Sheets, ничего устанавливать не нужно\n\n👉 Бесплатная демонстрация:\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
   }
 ]
