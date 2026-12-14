@@ -80,9 +80,10 @@
     "id": "photo-6",
     "type": "photo",
     "when": "2026-12-14T20:00:00+05:00",
-    "status": "pending",
+    "status": "sent",
     "photo_url": "https://raw.githubusercontent.com/xurramovxushnud829-stack/alfred-media/main/posters/p6.jpg",
-    "text": "Mehmon uxlab qoldi, soat 12:05. 😴\nCheck-out vaqti o'tdi: bot resepshnga xabar yuboradi, resepshn mehmonga hurmat bilan eslatadi, hisob avtomatik yopiladi. ✅\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz"
+    "text": "Mehmon uxlab qoldi, soat 12:05. 😴\nCheck-out vaqti o'tdi: bot resepshnga xabar yuboradi, resepshn mehmonga hurmat bilan eslatadi, hisob avtomatik yopiladi. ✅\n\n📞 +998 94 743 46 16\n🤖 @smart_hotel_uz_bot\n📸 instagram.com/smart_hotel_uz",
+    "sent_at": "2026-12-14T15:51:08.135002+00:00"
   },
   {
     "id": "tv-reel-uz",
